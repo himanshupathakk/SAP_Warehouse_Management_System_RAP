@@ -45,12 +45,13 @@ SAP Fiori Elements apps          List Report + Object Page
 
 - **Managed RAP business objects with draft:** create, edit, save and discard with draft tables;
   Edit, Activate, Discard, Resume and Prepare draft actions
-- **Validations** (behavior implementation in ABAP), for example:
+- **Validations** in the ABAP behavior pools: `validateProduct`, `validateSupplier`, `validateWarehouse`,
+  `validateStock` and `CheckSemanticKey`, for example:
   - product name must not be empty
   - quantity and price must not be negative
   - stock transaction date must not be empty or in the future
-- **Determinations:** automatic numbering of IDs, for example stock transactions `STK1000001`, `STK1000002`
-  and purchase requests `PUR1000001`
+- **Determinations:** `generateStockID` and `generateRequestID` (automatic numbering such as `STK1000001`
+  and `PUR1000001`), `setDefaultRemarks` and `getCities`
 - **Value helps:** CDS value-help views for products, suppliers and warehouses
   (`ZI_WHMS_PRODUCT_VH`, `ZI_WHMS_SUPPLIER_VHE`, `ZI_WHMS_WAREHOUSE_VH`)
 - **Associations** between stock movements / purchase requests and products, suppliers and warehouses
@@ -66,6 +67,7 @@ SAP Fiori Elements apps          List Report + Object Page
 - **ABAP Cloud only:** built on the SAP BTP ABAP Environment using released APIs, with no modifications of
   SAP standard code, so the extension stays upgrade-stable
 - **Access control** (CDS authorization objects) for the business services
+- **SAP object types and SAP object node types** for the business objects (5 each)
 - **Version control with Git** via abapGit
 - **Knowledge transfer document** created in ADT for the package
 - Agile teamwork in sprints with daily stand-ups and a retrospective
@@ -92,6 +94,7 @@ SAP Fiori Elements apps          List Report + Object Page
 ![Behavior definitions](docs/screenshots/11-behavior-definitions.png)
 ![Database tables](docs/screenshots/12-database-tables.png)
 ![Validation code](docs/screenshots/14-validation-code.png)
+![SAP object types, object node types and knowledge transfer document](docs/screenshots/15-sap-object-types-knowledge-transfer.png)
 
 ## How to import
 
